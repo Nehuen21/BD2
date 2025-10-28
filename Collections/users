@@ -1,0 +1,18 @@
+{
+  "_id": ObjectId("507f1f77bcf86cd799439011"),
+  "username": "Franco Quiroga",
+  "genre": "masculino",
+  "weigth": 70,
+  "heigth": 178,
+  "age": 21,
+  "followers": {},
+  "followed": {},
+  "profile_pic": "https://example.com/profile.jpg",
+  "last_activity": {},
+  "all_activities": {},
+  "last_trophy": {},
+  "all_trophies": {},
+  "email": "francoq@gmail.com",
+  "password": "**********",
+  "createdAt": ISODate("2024-05-23T12:00:00Z")
+}
